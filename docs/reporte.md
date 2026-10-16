@@ -45,8 +45,7 @@ tail -n +2 data/datos.csv | cut -d',' -f8,9 | sort -t',' -k8 | uniq | head -n 5
 
 ### Interpretación: 
 
-Para facilitar la visualización, hicimos un sort a través de la variable de Modelo de Carro y solo imprimimos los primeros cinco modelos únicos. Con esto, tenemos que los modelos de 296 Speciale, 296 y 330E son carros híbridos, mientras que los modelos de 500 y 500 son eléctricos.
-
+Para saber que tipo de vehículo eléctrico es cada modelo de carro. Primero se especificó la base de datos a utilizar y  se eliminó el encabezado de la base, luego reducí la base a solo las columnas 8 y 9 e hice un sorteo ascendiente según los valores de la columna 8. Después, se reduce las filas para que nos de solo los valores únicos de la columna 8 para que cada modelo salga solo una vez. Finalmente, para reducir la cantidad de datos que nos imprime la terminal, se usó head -n 5 para solo tener las primeras 5 columnas.
 
 ## Hallazgo del integrante B
 
