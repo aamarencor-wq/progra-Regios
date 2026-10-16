@@ -68,7 +68,7 @@ Con el comando grep, se hace un filtro a través de un patrón que definimos con
 
 ## Conclusión del equipo
 
-ESTADO_CONCLUSION: Como parte de este ejercicio, encontramos que con ciertos comandos se puede obtener información en específico que responda a una pregunta planteada por nosotros. Para mi caso, lo que hice fue que decidí buscar cuántos vehículos Cayenne del 2023 hay en la ciudad de Seattle utilizando el comando de grep y wc (que me permitió contar el total después de aplicar el filtrado mediante el patrón indicado). Esto es muy valioso para el análisis de datos, pues permite trabajar directamente desde la terminal y que ahí mismo nos muestre los resultados de lo que pedimos, lo cual resulta útil como valor agregado de la exploración de los datos. 
+ESTADO_CONCLUSION: Con el uso de comandos CLI, pudimos explorar una base de datos y hacer acciones para responder alguna pregunta que tengamos sobre ella, Específicamente, usamos una base de datos de la población de carros eléctricos en el estado de Washington en los Estados Unidos. Después de hacer una exploración inicial, utilizamos los comandos de ‘grep’ y ‘wc’ para cuantificar el número de carros del modelo Cayenne en Seattle durante el 2023. Adicionalmente, para poder identificar qué tipo de carro eléctrico es cada modelo de carro incluido en la base de datos, utilizamos los comandos: ‘tail’, ‘cut’, ‘sort’, ‘uniq’ y ‘head’. En general, esta tarea muestra que tan útil son los comandos de CLI en su habilidad para explorar una base de datos nueva y lo que se tiene que hacer si se genera conflictos en el merge de archivos en GitHub.
 
 ## Reflexión sobre Git
 
