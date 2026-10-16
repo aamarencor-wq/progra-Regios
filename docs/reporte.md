@@ -72,4 +72,24 @@ ESTADO_CONCLUSION: Con el uso de comandos CLI, pudimos explorar una base de dato
 
 ## Reflexión sobre Git
 
-Pendiente.
+1. ¿Por qué en la primera parte ambas personas pudieron modificar docs/reporte.md sin generar un conflicto?
+En la primera parte a nosotros si nos genero un conflicto pero fue en la parte de “Integrantes”. Cuando hicimos el pull usamos “git config pull.rebase false” para hacer el merge. Para resolver el error, abrimos el reporte en VSC e hicimos los cambios necesarios para resolver el conflicto
+
+2. ¿Por qué en la segunda parte sí apareció un conflicto?
+También ocurrió porque después de hacer un Pull Request desde el primer branch, el segundo pull request mostró que el espacio en la línea de conclusión ya estaba ocupado. Al correr este segundo pull request, el archivo del main branch se actualizó de manera errónea.
+
+3. ¿Qué información les dio git status durante la resolución?
+Antes de resolver nos dijo que teníamos unmerged paths y que teníamos que resolverlo antes de hacer un commit. Después de resolverlo, nos dijo que “All conflicts fixed but you are still merging”. Hicimos el commit y el push y al final en la branch de main teníamos el reporte merged correctamente.
+
+4. ¿Qué hicieron para resolver el conflicto?
+En la primera sección nos dimos cuenta que había un conflicto al hacer el pull request del segundo integrante, hicimos un pull para que nos haga merge en la computadora local la versión que tenía el integrante dos y la versión en el repositorio. La primera vez, manualmente en VSC combinamos los dos nombres de los integrantes y quitamos los marcadores. La segunda vez, elegimos una de las dos conclusiones para guardar y borramos la otra. 
+
+5. ¿Resolver un conflicto significa necesariamente escoger la versión de una sola persona?
+No necesariamente. También se puede crear una tercera versión donde se combinan las ideas de ambas personas para elaborar una idea más concreta del trabajo. Si se elige la versión de una persona, probablemente es porque toca todos los puntos necesarios o es mejor redactada.
+
+6. ¿Qué prácticas podrían utilizar en un proyecto real para reducir conflictos?
+Frecuentemente comunicarse con todos los compañeros que conforman el equipo para que todos sepan que está ocurriendo y el estado de los archivos en el main branch. Igualmente, es importante ser cuidadoso al hacer pull requests al main branch para asegurarse de que no se generen conflictos.
+
+7. ¿Qué diferencia observaron entre trabajar en una rama y trabajar directamente en main?
+Mientras que en una rama hay más libertad porque puedes hacer lo que quieras sin preocupación, al trabajar en la main branch, hay más restricción y cuidado ya que es el espacio en el que todos los miembros del equipo basan su trabajo.
+
