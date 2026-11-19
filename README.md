@@ -20,3 +20,56 @@ Hacer una exploración inicial y desarrollar hallazgos utilizando comandos de CL
 
 Ubicación del reporte final.
 El reporte final esta en el branch de Main en docs/reporte.md
+
+---
+
+# Tarea 4: De datos crudos a un reporte reproducible
+
+## Equipo
+- Armando Antonio Marenco Rodezno
+- Josué De Jesús Escobosa Burgara
+
+## Fuente de datos
+- **Nombre:**
+- **Institución / fuente:**
+- **Enlace:**
+- **Condiciones de uso:**
+- **Cobertura (temporal / geográfica):**
+
+## Pregunta central
+
+## Unidad de observación
+
+## Variables principales
+| Columna | Descripción | Tipo |
+|---|---|---|
+
+## Capas en DuckDB
+- `raw`:
+- `clean`:
+- `model`:
+
+## Decisiones de limpieza
+
+## Cómo reproducir el proyecto
+
+1. Instalar dependencias: `uv sync`
+2. Descargar los datos:
+   `mkdir -p data/raw data/db`
+   `curl -L "<URL>" -o data/raw/<nombre>.csv`
+3. Construir la base:
+   `duckdb data/db/<nombre>.duckdb -f sql/01_raw.sql`
+   `duckdb data/db/<nombre>.duckdb -f sql/02_clean.sql`
+   `duckdb data/db/<nombre>.duckdb -f sql/03_model.sql`
+4. Ejecutar los notebooks en orden: `nb01_estructura_perfilado.ipynb` y `nb02_preguntas_visualizaciones.ipynb`
+5. Renderizar el reporte: `quarto preview --port 13002`
+
+## Reporte
+- Audiencia:
+- Hallazgos principales:
+- Figuras publicadas: `docs/imgs/`
+
+## Reflexión
+- ¿Qué fue lo más difícil?
+- ¿Qué hallazgo es más sólido y cuál más frágil?
+- ¿Qué cambiaríamos con más tiempo?
