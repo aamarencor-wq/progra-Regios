@@ -1,0 +1,47 @@
+---
+title: "Vehículos eléctricos registrados en Washington"
+format:
+  html:
+    toc: true
+    theme: cosmo
+---
+
+## Pregunta
+
+¿Cómo se distribuyen los vehículos eléctricos registrados según su estado, tipo, rango eléctrico, fabricante y elegibilidad CAFV?
+
+## Resultados
+
+### ¿Qué estados tienen más vehículos?
+
+![Estados con más vehículos eléctricos registrados. Fuente: data.wa.gov; elaboración propia.](imgs/p1_vehiculos_por_estado.png){fig-alt="Gráfico de barras con el número de vehículos eléctricos por estado."}
+
+La figura muestra ... [escriban aquí una interpretación respaldada por su análisis].
+
+### ¿Cuántos vehículos eléctricos e híbridos hay en cada estado?
+
+![Vehículos eléctricos (BEV) e híbridos (PHEV) por estado. Fuente: data.wa.gov; elaboración propia.](imgs/p2_tipo_por_estado.png){fig-alt="Gráfico de barras con el número de vehículos BEV y PHEV por estado."}
+
+La figura muestra ... [escriban aquí una interpretación respaldada por su análisis].
+
+### ¿Cuál tipo de vehículo tiene más rango eléctrico en promedio?
+
+![Rango eléctrico promedio por tipo de vehículo. Fuente: data.wa.gov; elaboración propia.](imgs/p3_rango_por_tipo.png){fig-alt="Gráfico de barras con el rango eléctrico promedio de BEV y PHEV."}
+
+La figura muestra ... [escriban aquí una interpretación respaldada por su análisis].
+
+### ¿Cuál fabricante produce la mayor cantidad de vehículos?
+
+![Fabricantes con más vehículos registrados. Fuente: data.wa.gov; elaboración propia.](imgs/p4_fabricantes.png){fig-alt="Gráfico de barras con los fabricantes con más vehículos registrados."}
+
+La figura muestra ... [escriban aquí una interpretación respaldada por su análisis].
+
+### ¿Cuántos vehículos son elegibles como CAFV, en porcentaje?
+
+![Porcentaje de vehículos según su elegibilidad CAFV. Fuente: data.wa.gov; elaboración propia.](imgs/p5_elegibilidad_cafv.png){fig-alt="Gráfico de barras con el porcentaje de vehículos elegibles, desconocidos y no elegibles."}
+
+La figura muestra ... [escriban aquí una interpretación respaldada por su análisis].
+
+## Limitaciones
+
+[escriban aquí lo que los datos no permiten concluir.]
