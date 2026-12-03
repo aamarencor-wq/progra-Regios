@@ -29,7 +29,7 @@ Un vehículo eléctrico de batería (BEV) funciona solo con electricidad. Un hí
 
 ## Resumen Ejecutivo
 
-La base de datos debe ser vista como una de nivel estatal aunque tiene una columna de estados. Dado a la forma en que carros son registrados a la base, los resultados de las gráficas no sirven como una representación nacional y en vez una que demuestra la presencia de carros electricos en el estado de Washington.
+La base de datos debe ser vista como una que representa principalmente Washington aunque tiene una columna de estados. Dado a la forma en que carros son registrados a la base, los resultados de las gráficas no sirven como una representación nacional y en vez una que demuestra la presencia de carros electricos dentro del estado de Washington.
 
 Se observa que los vehiculos electricos con bateria (BEV) tienen una mayor presencia en el estado de Washington que los hibridos (PHEV). Esto demuestra el cambio en tendencias de este mercado y donde yace la demanda de la población.
 
@@ -39,89 +39,89 @@ La base de datos sufre de falta de información en especial cuando se trata de l
 
 ## Resultados
 
-### ¿Qué estados tienen más vehículos? 
+### ¿Qué condados tienen más vehículos? 
 
-Se utiliza la tabla model.vehiculos_por_estado para obtener los 10 estados con más vehículos eléctricos registrados.
+Se utiliza la tabla model.vehiculos_por_estado para obtener los 10 condados con más vehículos eléctricos registrados.
 
 ![Estados con más vehículos eléctricos registrados. Fuente: data.wa.gov; elaboración propia.](imgs/p1_vehiculos_por_condado.png){fig-alt="Gráfico de barras con el número de vehículos eléctricos por estado."}
 
 ### Interpretación
 
-Califronia, Florida y Texas estan entre los estados con más vehiculos electricos registrados del departamento de transporte del estado de Washington. Los estados seleccionados tienen altas poblaciones o son cercanas a Washington, lo que puede explicar la alta cantidad de vehiculos electricos registrados. No obstante, el estado de Washington facilmente tiene la mayor cantidad de vehiculos registrados debido a como se registran las unidades en esta base de datos.
+En general, hay más presencia de vehículos eléctricos (BEV) que híbridos (PHEV) en los condados de Washington con el condado de King teniendo la diferencia más notable.
 
 ### Limitaciones
 
-Debido al alto número de estados, pensamos que la base de datos cubria todos los estados de los Estados Unidos de manera relativamente equitativa. Si pudieramos obtener los registros nacionales de vehiculos electricos, podriamos lograr una mejor interpretación de los resultados.
+Debido al alto número de condados, una visualización de todos los condados al mismo tiempo no sería clara. Dado esto, se limita a los 10 condados con más vehículos eléctricos registrados.
 
 
-### ¿Cuántos vehículos eléctricos e híbridos hay en cada estado?
+### ¿Cuántos vehículos eléctricos e híbridos hay en cada condado?
 
-Se utiliza la tabla model.tipo_por_estado para obtener los 10 estados con más vehículos eléctricos e híbridos registrados de forma separada.
+Se utiliza la tabla model.tipo_por_estado para obtener los 10 condados con más vehículos eléctricos e híbridos registrados de forma separada.
 
 ![Vehículos eléctricos (BEV) e híbridos (PHEV) por estado. Fuente: data.wa.gov; elaboración propia.](imgs/p2_tipo_por_condado.png){fig-alt="Gráfico de barras con el número de vehículos BEV y PHEV por estado."}
 
 ### Interpretación
 
-La mayoría de los vehiculos se concentran en el estado de Washington con los carros eléctricos (BEV) teniendo una presencia mucho mayor que los híbridos (PHEV).
+En general, hay más presencia de vehículos eléctricos (BEV) que híbridos (PHEV) en los condados de Washington con el condado de King teniendo la diferencia más notable.
 
 ### Limitaciones
 
-Dado que el número de vehiculos electricos es drasticamente mayor en Washington, no se puede observar como se distribuyen los vehiculos electricos e hibridos en los otros estados.
+Aunque se muestran las proporciones de carros eléctricos e híbridos en los condados de Washington, no se puede comparar esta proporción a carros no eléctricos. Se puede ver que hay más carros eléctricos que híbridos, pero no se puede determinar si la proporción de carros eléctricos es alta o baja en comparación con los carros no eléctricos.
 
 
-### ¿Cuál tipo de vehículo tiene más rango eléctrico en promedio?
+### ¿Cuál modelo de carro tiene más rango eléctrico en promedio?
 
-Con la tabla model.distancia_por_modelo, se obtiene el rango electrico promedio de los vehiculos BEV y PHEV para ver cual es mayor.
+Con la tabla model.distancia_por_modelo se obtienen los 10 modelos con mayor rango eléctrico promedio. Solo se consideran vehículos con rango mayor a 0.
 
 ![Rango eléctrico promedio por tipo de vehículo. Fuente: data.wa.gov; elaboración propia.](imgs/p3_rango_por_modelo.png){fig-alt="Gráfico de barras con el rango eléctrico promedio de BEV y PHEV."}
 
 ### Interpretación
 
-Los vehiculos eléctricos (BEV) tienen un rango electrico promedio mayor que los vehiculos híbridos (PHEV). Esto es consistente con la expectativa de que los BEV, al depender únicamente de la energía eléctrica, estan diseñados para cubrir distancias más largas. Sin embargo, según la base de datos, la diferencia no es tan grande como se esperaría.
+Los 10 modelos con mayor rango eléctrico promedio son todos eléctricos (BEV) y todos tienen un rango eléctrico promedio mayor a 220 millas.
 
 ### Limitaciones
 
-La base de datos declara que muchos de los vehiculos BEV tienen un rango electrico de 0. Dudamos que es un error ya que otras columnas presentan valores nulos. En este caso, pensamos que la base de datos lo marco como 0 para indicar que este rango aun no ha sido determinado para cuadrar con las categorias de la columna CAFV de la base. La diferencia en rango electrico parece ser poco, pero en realidad el rango para carros BEV esta sesgada por un alto número de registors denominados como 0.
+Dado que la base de datos no tiene información de todos los modelos de vehículos eléctricos, es posible que existan otros modelos con mayor rango eléctrico promedio que no se encuentran en esta base de datos. Adicionalmente, dado la gran cantidad de modelos, no se puede visualizar bien la comparación con otros modelos, entre estos incluyendo el vehículo híbrido (PHEV) con mayor rango eléctrico promedio.
 
 
-### ¿Cuál fabricante produce la mayor cantidad de vehículos?
+### ¿Cuál fabricante produce la mayor cantidad de vehículos en cada condado?
 
-Con la tabla model.fabricantes_presencia, se obtiene el número de vehículos registrados por fabricante para ver cuál es el que produce más vehículos.
+Con la tabla model.fabricantes_presencia se obtienen los 3 fabricantes con más vehículos registrados en cada condado y cuántos vehículos tiene cada uno. La gráfica muestra los 5 condados con más vehículos.
 
 ![Fabricantes con más vehículos registrados. Fuente: data.wa.gov; elaboración propia.](imgs/p4_fabricantes_por_condado.png){fig-alt="Gráfico de barras con los fabricantes con más vehículos registrados."}
 
 ### Interpretación
 
-Tesla es el fabricante con más vehículos eléctricos registrados, lo cual es consistente con su posición de liderazgo en el mercado de vehículos eléctricos. Las demas marcas, al tener una oferta de carros electricos menos enfocada, tienen una menor presencia pero sus cantidades fabricadas son relativamente iguales entre si.
+En los 5 condados con más vehículos eléctricos registrados, Tesla y Chevrolet son los que consistentemente tienen la mayor presencia. Tesla en especial tiene una presencia significativa en comparación a los otros fabricantes, especialmente en el condado de King.
 
 ### Limitaciones
 
-Ya que la base de datos se basa en carros registrados en el estado de Washington, la gráfica no refleja la cantidad general de vehiculos electricos en el país. Para eso se necesitaria un registro nacional de carros electricos.
+La base de datos solo registra vehículos eléctricos e híbridos entonces no se sabe si estos fabricantes tienen una presencia similar en los vehículos no eléctricos.
 
 
-### ¿Cuántos vehículos son elegibles como CAFV, en porcentaje?
+### Cuántos vehículos son elegibles como CAFV, en porcentaje en cada condado?
 
-A través de la tabla model.elegibilidad_cafv, se obtiene el porcentaje de vehículos que son elegibles o no como CAFV (Clean Alternative Fuel Vehicle)
+A través de la tabla model.elegibilidad_cafv se obtiene, para los 10 condados con más vehículos, el porcentaje de vehículos elegibles y no elegibles como CAFV (Clean Alternative Fuel Vehicle). Se excluyen los vehículos con elegibilidad desconocida.
 
 ![Porcentaje de vehículos según su elegibilidad CAFV. Fuente: data.wa.gov; elaboración propia.](imgs/p5_elegibilidad_cafv_por_condado.png){fig-alt="Gráfico de barras con el porcentaje de vehículos elegibles, desconocidos y no elegibles."}
 
 ### Interpretación
 
-Más de un cuarto de los vehiculos electricos registrados por el departamento de transporte deWashington son elegibles como CAFV, lo que indica que cumplen con los criterios de eficiencia y sostenibilidad establecidos por las autoridades. Por otro lado, menos del 10% de los vehiculos no son elegibles, y el resto aún no han sido clasificados.
+Al tomar en consideración los vehículos eléctricos que han sido clasificados como elegibles o no elegibles como CAFV, se puede ver que la mayoría de los véhiculos en los condados con más vehículos son elegibles como CAFV.
 
 ### Limitaciones
 
-Además que la base de datos se concentra en Washington, debido a que la mayoría de los vehiculos aún no han sido clasifiados, no podemos medir con precisión que tan limpios son los vehiculos electricos.
+Aún no se han clasificado muchos de los vehículos eléctricos, por lo que no se puede determinar con precisión qué tan limpios son los vehículos eléctricos en general y que condados son relativamente más "limpios" que otros.
 
 
 ## Conclusión
 
-Los vehículos eléctricos de esta base se concentran casi por completo en Washington: 303,470 de los 304,258 vehículos (99.7%) están registrados en ese estado. Esto se explica porque la base proviene del registro estatal de Washington, por lo que no permite comparar la adopción de vehículos eléctricos entre estados.
+Los vehículos eléctricos de esta base se concentran casi por completo en Washington: 303,470 de los 304,258 vehículos (99.7%) están registrados en ese estado. Esto se explica porque la base proviene del registro estatal de Washington, por lo que no permite comparar la adopción de vehículos eléctricos entre estados. Dado esto, se decidio hacer un análisis a nivel condado del estado de Washington. Sin embargo, debido al alto número de condado, la comparación entre ellos en las gráficas no es perfecta.
 
-Dentro de esta población predominan los vehículos eléctricos de batería (BEV): representan el 80.6% del total, frente a 19.4% de híbridos enchufables (PHEV). Es decir, por cada híbrido enchufable hay aproximadamente cuatro vehículos que funcionan solo con electricidad.
+Dentro de esta población predominan los vehículos eléctricos de batería (BEV): con la mayoria de los condados teniendo un mayor registro de este tipo de carro que los híbridos enchufables (PHEV).
 
-El mercado está muy concentrado en una sola marca: Tesla tiene alrededor de 124,000 vehículos registrados.
+El mercado está muy concentrado en una sola marca: Tesla tiene una presencia predomienante en todos los condados.
 
-El resultado más importante sobre la calidad de los datos es que la mayoría de los vehículos eléctricos de batería no tiene su rango eléctrico investigado. Por eso, el ~66.0% de los vehículos tiene una elegibilidad CAFV desconocida y el rango promedio de los BEV aparece mucho más bajo de lo que probablemente es en realidad (aproximadamente 36 millas). Con la información disponible no se puede afirmar que la mayoría de los vehículos no califique como vehículo de combustible alternativo limpio, ni que los BEV tengan poca autonomía.
+El resultado más importante sobre la calidad de los datos es que la mayoría de los vehículos eléctricos de batería no tiene su rango eléctrico investigado. Esto causa que la mayoria de los vehículos no tengan una calificación. Dado esto, decidimos solo tomar registros con un rango eléctrico mayor a 0 y no registrar los carros cuya eligibilidad es desconocida.
 
 Posibles implicaciones. Se muestra la necesidad de completar la información sobre el rango eléctrico de los vehículos más recientes, sin la cual no es posible evaluar su autonomía real ni su elegibilidad como vehículos limpios.

@@ -10,4 +10,4 @@ SELECT
     "Clean Alternative Fuel Vehicle (CAFV) Eligibility"::VARCHAR AS clean_arternative_fuel_eligibility,
     "Electric Range"::INTEGER AS rango_electrico
 FROM raw.vehiculos_electricos
-WHERE "State" = 'WA'
+WHERE "State" = 'WA';
