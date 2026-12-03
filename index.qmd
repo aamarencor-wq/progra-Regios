@@ -1,0 +1,13 @@
+---
+title: "Vehículos eléctricos registrados en Washington"
+subtitle: "Fuente: Electric Vehicle Population Data - Publicada por: Washington State Department of Licensing"
+lang: es
+format:
+  html:
+    embed-resources: true
+---
+
+Este sitio presenta una exploración de datos...
+
+
+[Ver el reporte completo](docs/reporte.html)
